@@ -1,0 +1,17 @@
+{
+  "name": "meal-photo-eval",
+  "version": "1.0.0",
+  "description": "Measures how well AI models read the calories in a meal photo, and what each answer costs.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "compare": "node src/compare.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

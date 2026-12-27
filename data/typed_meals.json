@@ -1,0 +1,142 @@
+[
+  {
+    "id": "banana",
+    "text": "one medium banana",
+    "kcal": 105,
+    "fat": 0.4,
+    "source": "USDA"
+  },
+  {
+    "id": "eggs",
+    "text": "two large eggs scrambled in a teaspoon of butter",
+    "kcal": 180,
+    "fat": 13,
+    "source": "USDA + butter"
+  },
+  {
+    "id": "ranch",
+    "text": "four tablespoons of regular ranch dressing",
+    "kcal": 260,
+    "fat": 26,
+    "source": "Hidden Valley label, 2 tbsp = 130"
+  },
+  {
+    "id": "mayo",
+    "text": "two tablespoons of mayonnaise",
+    "kcal": 180,
+    "fat": 20,
+    "source": "Hellmann's label"
+  },
+  {
+    "id": "pb",
+    "text": "two tablespoons of peanut butter",
+    "kcal": 190,
+    "fat": 16,
+    "source": "Jif label"
+  },
+  {
+    "id": "oliveoil",
+    "text": "a tablespoon of olive oil",
+    "kcal": 120,
+    "fat": 14,
+    "source": "USDA"
+  },
+  {
+    "id": "cheddar",
+    "text": "two ounces of cheddar cheese",
+    "kcal": 230,
+    "fat": 19,
+    "source": "USDA"
+  },
+  {
+    "id": "almonds",
+    "text": "a one ounce handful of almonds",
+    "kcal": 165,
+    "fat": 14,
+    "source": "USDA"
+  },
+  {
+    "id": "bigmac",
+    "text": "a McDonald's Big Mac",
+    "kcal": 590,
+    "fat": 34,
+    "source": "McDonald's menu"
+  },
+  {
+    "id": "cfa",
+    "text": "a Chick-fil-A original chicken sandwich",
+    "kcal": 440,
+    "fat": 17,
+    "source": "Chick-fil-A menu"
+  },
+  {
+    "id": "chipotle",
+    "text": "a Chipotle chicken burrito bowl with white rice, black beans, cheese, sour cream, guacamole and mild salsa",
+    "kcal": 1000,
+    "fat": 46,
+    "source": "Chipotle calculator"
+  },
+  {
+    "id": "latte",
+    "text": "a Starbucks grande caffe latte with 2% milk",
+    "kcal": 190,
+    "fat": 7,
+    "source": "Starbucks menu"
+  },
+  {
+    "id": "coke",
+    "text": "a 12 ounce can of Coca-Cola",
+    "kcal": 140,
+    "fat": 0,
+    "source": "label"
+  },
+  {
+    "id": "beer",
+    "text": "a 12 ounce bottle of Budweiser",
+    "kcal": 145,
+    "fat": 0,
+    "source": "AB InBev"
+  },
+  {
+    "id": "clif",
+    "text": "a Clif Bar, chocolate chip",
+    "kcal": 250,
+    "fat": 6,
+    "source": "label"
+  },
+  {
+    "id": "oreos",
+    "text": "three Oreo cookies",
+    "kcal": 160,
+    "fat": 7,
+    "source": "label"
+  },
+  {
+    "id": "rice",
+    "text": "one cup of cooked white rice",
+    "kcal": 205,
+    "fat": 0.4,
+    "source": "USDA"
+  },
+  {
+    "id": "chicken",
+    "text": "six ounces of grilled chicken breast",
+    "kcal": 280,
+    "fat": 6,
+    "source": "USDA"
+  },
+  {
+    "id": "pizza",
+    "text": "two slices of a large Domino's hand tossed pepperoni pizza",
+    "kcal": 600,
+    "fat": 24,
+    "source": "Domino's, ~300/slice"
+  },
+  {
+    "id": "salad",
+    "text": "a chicken caesar salad from a restaurant",
+    "kcal": 700,
+    "fat": 45,
+    "source": "typical chain, e.g. Panera 640-800"
+  }
+]

@@ -1,0 +1,25 @@
+118 photos and 20 typed meals that every model could read, of 140 asked.
+
+                                        Gemini 3.5 Flash-Lite       Gemini 3.8 Flash         Haiku 5.5, low      Haiku 5.5, medium  same guess every time
+1,000 phone-photo scans, today                          $2.35                  $4.50                  $1.03                  $1.29
+  from 1 January 2027                                   $2.35                  $9.00                  $1.03                  $1.29
+calories off, per 100 eaten                              26.6                   23.7                   33.2                   35.0                   39.3
+  phone photos                                           23.4                   22.2                   27.6                   29.0
+  weighed plates                                         30.5                   25.6                   40.3                   42.5
+  typed meals (not counted above)                         5.4                    2.7                    2.7                    2.9
+photos within 20% of the truth                            41%                    51%                    40%                    36%                    32%
+guesses run high (+) or low (-)                           +2%                    -1%                   +15%                   +18%
+protein off, per 100 g                                   31.9                   30.8                   37.0                   38.9
+total matches its ingredients                             85%                    88%                    88%                   100%
+no usable answer                                         0.0%                   0.0%                   1.4%                   0.0%
+usual wait                                              1.8 s                  4.3 s                  3.2 s                  6.8 s
+over the server's 12 s limit                               0%                     0%                     0%                     3%
+further off than the best, per 100           2.9 (0.6 to 5.3)                      -      9.5 (4.8 to 14.4)     11.3 (5.8 to 17.2)
+verdict                                           not settled          most accurate            not settled            too far off
+
+The rule, set before the first run: the cheapest model wins, unless its calories are
+more than 5 per 100 further off than the most accurate one's, or it leaves more than
+2 more scans in 100 without an answer.
+By that rule: Gemini 3.8 Flash.
+Gemini 3.5 Flash-Lite is cheaper, but it would take more photos to be sure.
+Haiku 5.5, low is cheaper, but it would take more photos to be sure.

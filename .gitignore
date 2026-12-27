@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.DS_Store
+.env
+.env.*
+
+# 270 MB of other people's photos: data/photos.py downloads them
+data/photos/

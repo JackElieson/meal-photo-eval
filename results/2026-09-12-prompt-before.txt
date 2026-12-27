@@ -1,0 +1,27 @@
+prompt: before tuning  (4671 chars)  model: qwen3.8:27b
+
+item        truth  model     err     fat model     err   name the model gave
+------------------------------------------------------------------------------------------------
+banana        105    105     +0%     0.4     0   -100%   One Medium Banana  (10s)
+eggs          180    191     +6%      13    14     +8%   Scrambled Eggs with Butter  (13s)
+ranch         260    180    -31%      26    18    -31%   Ranch Dressing  (12s)
+mayo          180    180     +0%      20    20     +0%   Mayonnaise  (9s)
+pb            190    188     -1%      16    16     +0%   Peanut Butter (2 tbsp)  (11s)
+oliveoil      120    119     -1%      14    14     +0%   Olive Oil  (7s)
+cheddar       230    230     +0%      19    19     +0%   Cheddar Cheese (2 oz)  (11s)
+almonds       165    164     -1%      14    14     +0%   Almonds (1 oz handful)  (10s)
+bigmac        590    ERR   Expecting value: line 1 column 1 (char 0)
+cfa           440    380    -14%      17    16     -6%   Chick-fil-A Original Chicken Sandwic  (34s)
+chipotle     1000    759    -24%      46    26    -43%   Chipotle Chicken Burrito Bowl  (30s)
+latte         190    190     +0%       7     7     +0%   Starbucks Grande Caffe Latte (2% Mil  (17s)
+coke          140    140     +0%       0     0      -   Coca-Cola (12 oz can)  (7s)
+beer          145    145     +0%       0     0      -   Budweiser 12 oz Bottle  (8s)
+clif          250    240     -4%       6     8    +33%   Clif Bar, Chocolate Chip  (9s)
+oreos         160    159     -1%       7     8    +14%   Three Oreo Cookies  (10s)
+rice          205    206     +0%     0.4     0   -100%   Cooked White Rice  (9s)
+chicken       280    281     +0%       6     6     +0%   Grilled Chicken Breast (6 oz)  (11s)
+pizza         600    570     -5%      24    24     +0%   Domino's Large Hand-Tossed Pepperoni  (33s)
+salad         700    680     -3%      45    38    -16%   Chicken Caesar Salad (Restaurant)  (24s)
+------------------------------------------------------------------------------------------------
+calories  mean signed error -4%   mean |error| 5%   within ±15%: 17/19   low: 2   high: 0
+fat       mean signed error -14%   mean |error| 21%
